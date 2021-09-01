@@ -2,9 +2,25 @@
 
 Hammers allow you to break 3x3 blocks !
 
-You can get it by two ways :
+You can craft it :
 
-* `/sgive` command (Usage : `/sgive username hammer`)
+![Hammer Craft](https://vortezz.fr/public/assets/picture/craft_hammer.png)
 
-* Craft it !
+## Upgrades
+
+You can set upgrades in an anvil
+
+Smelt Upgrade :
+
+![Hammer Craft](https://vortezz.fr/public/assets/picture/craft_smelt.png)
+
+Fortune Upgrade :
+
+![Hammer Craft](https://vortezz.fr/public/assets/picture/craft_fortune.png)
+
+Speed Upgrade :
+
+![Hammer Craft](https://vortezz.fr/public/assets/picture/craft_speed.png)
+
+You can give items using that command : `/sgive [user] [hammer|hammerfull|smelt|fortune|speed] (Quantity)`
 
